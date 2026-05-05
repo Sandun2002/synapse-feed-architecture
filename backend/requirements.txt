@@ -1,0 +1,43 @@
+﻿# Core Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.0
+contextlib2==21.6.0
+
+# Database (SQLAlchemy + SQLModel + Migrations)
+sqlmodel==0.0.22
+alembic==1.13.3
+# Using binary for easier setup in Docker/Dev
+psycopg2-binary==2.9.10
+asyncpg==0.30.0
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.0
+python-multipart==0.0.17
+
+# Rate Limiting
+slowapi==0.1.9
+redis==5.0.1
+
+# Email
+fastapi-mail==1.4.1
+
+# Utilities
+python-dotenv==1.0.1
+python-slugify==8.0.4
+email-validator==2.2.0
+sib-api-v3-sdk>=7.6.0
+psutil==6.1.0  # For memory and process monitoring
+
+# Media & File Processing
+boto3==1.35.60
+Pillow==11.0.0
+# Linux-compatible magic numbers (Docker)
+python-magic==0.4.27
+
+# Dev Tools (Optional but recommended)
+pytest==8.3.3
+black==24.10.0
+isort==5.13.2
